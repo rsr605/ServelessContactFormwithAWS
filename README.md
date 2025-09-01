@@ -75,5 +75,7 @@ Build a serverless contact form using AWS Lambda, Amazon API Gateway, and Amazon
 7. Create S3 bucket
 8. Test: Send an email
 
+Link Video
+https://drive.google.com/file/d/1hWPvoAVgp57DA043Q0r0JX2cdWwMhKDq/view?usp=sharing
 
 Rohit Singh
