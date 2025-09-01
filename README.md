@@ -77,7 +77,7 @@ Build a serverless contact form using AWS Lambda, Amazon API Gateway, and Amazon
 
 
 Link Video
-[![Watch the video]([https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID](https://drive.google.com/file/d/1hWPvoAVgp57DA043Q0r0JX2cdWwMhKDq/view?usp=sharing))
+[![Watch the video](https://drive.google.com/file/d/1hWPvoAVgp57DA043Q0r0JX2cdWwMhKDq/view?usp=sharing)
 
 
 
